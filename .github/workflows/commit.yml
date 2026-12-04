@@ -14,7 +14,7 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v4
 
-      - name: Make 2 commits
+      - name: Make 0 commits
         run: |
           git config user.name "munazzaghazali7-hash"
           git config user.email "munazzaghazali7@gmail.com"
